@@ -108,7 +108,7 @@ div.stButton > button {
 # -------------------------------------
 # 요일 선택
 # -------------------------------------
-st.markdown("요일 선택")
+st.markdown(:orange["요일 선택"])
 day_cols = st.columns(7)
 for i, day_name in enumerate(DAYS):
     with day_cols[i]:
