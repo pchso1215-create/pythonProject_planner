@@ -92,6 +92,7 @@ st.markdown("""
     background: white; border: 1px solid red; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
+.test{color: red; display:inline}
 .small-muted { color: blue; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
@@ -130,8 +131,7 @@ items.sort(key=lambda x: x.get("time", "00:00"))
 total = len(items)
 completed = sum(1 for item in items if item.get("done", False))
 rate = int(completed / total * 100) if total else 0
-st.markdown("""<div style="color:red">""")
-st.markdown(f"### 💜 <div style='color:#333'>{day}</div> 시간표",
+st.markdown(f"### 💜 <div class='test'>{day}</div> 시간표",
     unsafe_allow_html=True)
 with st.container(border=True):
     metric_cols = st.columns([2, 1, 1])
@@ -140,7 +140,6 @@ with st.container(border=True):
     metric_cols[2].metric("전체 일정", f"{total}개")
     st.progress(rate / 100 if total else 0)
     st.caption(f"{completed} / {total}개 일정 완료")
-st.markdown("""</div>""")
 # -------------------------------------
 # 시간표 표 및 완료 체크
 # -------------------------------------
