@@ -82,11 +82,11 @@ st.markdown("""
 .stApp { background: #e5d6ff; }
 .block-container { max-width: 1200px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
-    background: #eee;
+    background: #ddd;
     color: #333; padding: 27px 30px; border-radius: 18px;
     margin-bottom: 22px; box-shadow: 0 8px 24px rgba(124,58,237,.16);
 }
-.hero h1 { color: white; font-size: 29px; margin: 0 0 5px 0; }
+.hero h1 { color: #333; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #000; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
     background: white; border: 1px solid red; border-radius: 16px;
