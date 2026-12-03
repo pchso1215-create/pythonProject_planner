@@ -130,7 +130,7 @@ items.sort(key=lambda x: x.get("time", "00:00"))
 total = len(items)
 completed = sum(1 for item in items if item.get("done", False))
 rate = int(completed / total * 100) if total else 0
-
+<div style="color:red">
 st.markdown(f"### 💜 {day} 시간표")
 with st.container(border=True):
     metric_cols = st.columns([2, 1, 1])
@@ -139,7 +139,7 @@ with st.container(border=True):
     metric_cols[2].metric("전체 일정", f"{total}개")
     st.progress(rate / 100 if total else 0)
     st.caption(f"{completed} / {total}개 일정 완료")
-
+</div>
 # -------------------------------------
 # 시간표 표 및 완료 체크
 # -------------------------------------
