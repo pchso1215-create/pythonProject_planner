@@ -8,7 +8,7 @@ import streamlit as st
 # =====================================
 
 st.set_page_config(
-    page_title="계획표",
+    page_title="2월 계획표",
     layout="wide",
 )
 
