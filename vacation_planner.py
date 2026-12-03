@@ -109,13 +109,7 @@ div.stButton > button {
 # -------------------------------------
 # 요일 선택
 # -------------------------------------
-st.markdown( """
-    <div style="background-color: #311B92; color: white; padding: 10px 15px; border-radius: 5px; font-weight: bold;">
-        요일 선택
-    </div>
-    """,
-    unsafe_allow_html=True,
-           )
+st.markdown( "요일 선택")
 day_cols = st.columns(7)
 for i, day_name in enumerate(DAYS):
     with day_cols[i]:
