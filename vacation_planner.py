@@ -133,7 +133,7 @@ completed = sum(1 for item in items if item.get("done", False))
 rate = int(completed / total * 100) if total else 0
 st.markdown(f"### 💜 <div class='test'>{day}</div> 시간표",
     unsafe_allow_html=True)
-with st.container(border=True):
+with st.container(border=True, background="#95754cd"):
     metric_cols = st.columns([2, 1, 1])
     metric_cols[0].metric("오늘의 계획 달성률", f"{rate}%")
     metric_cols[1].metric("완료", f"{completed}개")
