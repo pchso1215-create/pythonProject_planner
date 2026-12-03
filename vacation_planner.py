@@ -92,7 +92,7 @@ st.markdown("""
     background: white; border: 1px solid red; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
-.test{color: #311B92; display:inline}
+.test{color: #ede7ef6; background-color: "#311B92"}
 .small-muted { color: blue; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
