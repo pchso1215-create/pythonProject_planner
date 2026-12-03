@@ -8,7 +8,7 @@ import streamlit as st
 # =====================================
 
 st.set_page_config(
-    page_title="2월 계획표",
+    page_title="계획표",
     layout="wide",
 )
 
@@ -101,8 +101,8 @@ div.stButton > button {
 [data-testid="stMetricValue"] { color: #311B92; }
 </style>
 <div class="hero">
-  <h1>2월 계획표</h1>
-  <p> FEV PLANNER</p>
+  <h1>계획표</h1>
+  <p>PLANNER</p>
 </div>
 """, unsafe_allow_html=True)
 
