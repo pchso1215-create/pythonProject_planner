@@ -113,6 +113,22 @@ st.markdown( "요일 선택")
 day_cols = st.columns(7)
 for i, day_name in enumerate(DAYS):
     with day_cols[i]:
+        st.markdown("""
+<style>
+/* primary 버튼 기본 배경색 및 테두리 */
+button[kind="primary"] {
+    background-color: #3B82F6 !important;
+    border-color: #3B82F6 !important;
+    color: white !important;
+}
+
+/* 마우스를 올렸을 때 (hover) */
+button[kind="primary"]:hover {
+    background-color: #2563EB !important;
+    border-color: #2563EB !important;
+}
+</style>
+""", unsafe_allow_html=True)
         if st.button(
             day_name[:1],
             key=f"day_{i}",
