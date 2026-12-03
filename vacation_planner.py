@@ -83,21 +83,21 @@ st.markdown("""
 .block-container { max-width: 1200px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
     background: #ddd;
-    color: #333; padding: 27px 30px; border-radius: 18px;
+    color: #311B92; padding: 27px 30px; border-radius: 18px;
     margin-bottom: 22px; box-shadow: 0 8px 24px rgba(124,58,237,.16);
 }
-.hero h1 { color: #333; font-size: 29px; margin: 0 0 5px 0; }
+.hero h1 { color: #311B92; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #000; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
     background: white; border: 1px solid red; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
-.test{color: red; display:inline}
+.test{color: #311B92; display:inline}
 .small-muted { color: blue; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
 }
-[data-testid="stMetricValue"] { color: red; }
+[data-testid="stMetricValue"] { color: #311B92; }
 </style>
 <div class="hero">
   <h1>계획표</h1>
@@ -108,7 +108,7 @@ div.stButton > button {
 # -------------------------------------
 # 요일 선택
 # -------------------------------------
-st.markdown(:orange["요일 선택"])
+st.markdown("요일 선택")
 day_cols = st.columns(7)
 for i, day_name in enumerate(DAYS):
     with day_cols[i]:
